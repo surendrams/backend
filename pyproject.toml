@@ -1,0 +1,13 @@
+[project]
+name = "stock-dashboard-backend"
+version = "0.1.0"
+description = "Backend API for Stock Analysis Dashboard"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.7.0",
+    "starlette>=0.50.0",
+    "google-adk>=1.23.0",
+]
